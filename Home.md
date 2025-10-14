@@ -1,5 +1,3 @@
-# Refiller Wiki
-
 Welcome to the Refiller wiki! This should cover everything you need to know about Refiller, a smart QuickStack and inventory sorting mod for Minecraft Fabric inspired by Terraria.
 
 ## Wiki Contents
